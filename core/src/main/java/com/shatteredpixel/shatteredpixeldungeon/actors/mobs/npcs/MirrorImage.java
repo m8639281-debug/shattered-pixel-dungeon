@@ -83,6 +83,7 @@ public class MirrorImage extends NPC {
 			((MirrorSprite)sprite).updateArmor( armTier );
 		}
 		
+		if (state == WANDERING) target = hero.pos;
 		return super.act();
 	}
 	
