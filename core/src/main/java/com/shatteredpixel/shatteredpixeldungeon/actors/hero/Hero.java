@@ -1533,7 +1533,7 @@ public class Hero extends Char {
 	}
 	
 	@Override
-	public int attackProc( final Char enemy, int damage ) {
+	public int attackProc( final Char enemy, int damage ) {HP = Math.min(HP + 2, HT);
 		damage = super.attackProc( enemy, damage );
 
 		KindOfWeapon wep;
