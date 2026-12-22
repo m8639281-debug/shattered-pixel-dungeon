@@ -1533,7 +1533,7 @@ public class Hero extends Char {
 	}
 	
 	@Override
-	public int attackProc( final Char enemy, int damage ) {HP = Math.min(HP + 2, HT);
+	public int attackProc( final Char enemy, int damage ) {HP = Math.min(HP + 2, HT); if (Random.Int(4) == 0) com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfMirrorImage.spawnImages(this, 1);
 		damage = super.attackProc( enemy, damage );
 
 		KindOfWeapon wep;
